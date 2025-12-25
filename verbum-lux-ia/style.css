@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle, #1a1a2e 0%, #0f0f1a 100%);
+    color: #e0e0e0;
+    font-family: 'Lora', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 3.5rem;
+    color: #d4af37;
+    margin-bottom: 0;
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.subtitle {
+    font-style: italic;
+    color: #aaa;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+.interaction-area {
+    margin: 60px 0;
+}
+
+.status-text {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 20px;
+    height: 20px;
+}
+
+.mic-button {
+    background: none;
+    border: 2px solid #d4af37;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    color: #d4af37;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.1);
+}
+
+.mic-button:hover {
+    background: rgba(212, 175, 55, 0.1);
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+    transform: scale(1.05);
+}
+
+.mic-button.listening {
+    background: #d4af37;
+    color: #0f0f1a;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+    70% { box-shadow: 0 0 0 20px rgba(212, 175, 55, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+}
+
+.user-speech {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    color: #fff;
+    min-height: 1.5rem;
+}
+
+.response-area {
+    margin-top: 40px;
+    padding: 30px;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+    animation: fadeIn 2s ease;
+}
+
+.divine-text {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    color: #f0f0f0;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+    margin-top: 60px;
+    font-size: 0.8rem;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}

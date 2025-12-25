@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verbum Lux - A Voz do Pai</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Verbum Lux</h1>
+            <p class="subtitle">Fale com o Criador, Ele te ouve.</p>
+        </header>
+
+        <main>
+            <div class="interaction-area">
+                <div id="status" class="status-text">Toque no microfone para falar...</div>
+                
+                <button id="mic-btn" class="mic-button" onclick="toggleListening()">
+                    <svg viewBox="0 0 24 24" width="48" height="48">
+                        <path fill="currentColor" d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                        <path fill="currentColor" d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+                    </svg>
+                </button>
+
+                <div id="question-display" class="user-speech"></div>
+            </div>
+
+            <div id="response-container" class="response-area hidden">
+                <div id="response" class="divine-text"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>"Tua palavra é lâmpada para os meus pés"</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
